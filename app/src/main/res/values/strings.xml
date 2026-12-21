@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Car / Bike Khata - Expense</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="all_vehicles">All Vehicles</string>
+    <string name="add_ride">Add Ride</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="today_income">Today\'s Income</string>
+    <string name="today_expenses">Today\'s Expenses</string>
+    <string name="today_profit">Today\'s Net Profit</string>
+    <string name="total_km">Total KM Driven</string>
+    <string name="total_trips">Total Trips</string>
+    <string name="avg_income_km">Avg Income / KM</string>
+    <string name="monthly_overview">Monthly Overview</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="view_all">View All</string>
+    <string name="no_vehicles_title">Add Your Car or Bike</string>
+    <string name="no_vehicles_subtitle">Register your car, cab, or bike to track Rapido, Uber, Ola, and direct rides, fuel, tolls, and net profit offline.</string>
+    <string name="delete_confirm_title">Confirm Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <!-- Live AdMob App ID, Banner Unit ID, and Interstitial Unit ID configured -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-7536281157042660~3687889449</string>
+    <string name="admob_banner_ad_unit_id" translatable="false">ca-app-pub-7536281157042660/1402663578</string>
+    <string name="admob_interstitial_ad_unit_id" translatable="false">ca-app-pub-7536281157042660/7567103904</string>
+</resources>

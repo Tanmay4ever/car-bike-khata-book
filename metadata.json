@@ -1,0 +1,6 @@
+{
+  "name": "Car / Bike Khata - Expense",
+  "description": "Offline car and bike income, expense, trip-wise profit tracker for Rapido, Uber, Ola, and cab/bike riders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
